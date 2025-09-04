@@ -1,0 +1,18 @@
+# Core dependencies
+streamlit==1.45.1
+sentence-transformers==2.7.0
+chromadb==0.5.5
+transformers==4.44.2
+torch==2.3.1
+accelerate==0.33.0
+numpy==1.26.4
+scikit-learn==1.5.1
+python-dotenv==1.0.1
+tqdm==4.66.4
+requests==2.32.3
+
+# For PDF processing (if needed)
+# Note: Unstructured requires system dependencies that may not be available on Spaces
+# pdfminer.six==20220524
+# pillow==10.3.0
+# pytesseract==0.3.10
