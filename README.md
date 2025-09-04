@@ -1,6 +1,8 @@
 # 🔬 Scientific Literature RAG System
 
-An end-to-end, domain-specific Retrieval-Augmented Generation (RAG) system for answering questions about scientific literature. This system processes arXiv papers from the Quantitative Biology category and provides AI-powered answers with verifiable citations.
+This project is a domain-specific Retrieval-Augmented Generation (RAG) system designed to tackle the challenge of information retrieval from dense scientific literature. It ingests a collection of research papers from a specific domain (e.g., Physics from arXiv), indexes them in a vector database, and uses a Large Language Model (LLM) to answer natural language questions.
+
+The system is engineered to understand technical terminology, parse mathematical notations, and provide accurate, synthesized answers complete with citations to the original source documents, effectively creating an intelligent research assistant. This system processes arXiv papers from the Quantitative Biology category and provides AI-powered answers with verifiable citations.
 
 ## 🚀 Live Demo
 
